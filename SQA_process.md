@@ -29,7 +29,7 @@ flowchart LR
 flowchart LR
     subgraph Entwicklung ["Produktentwicklung und Design"]
         A["User Stories"] --> B["Mockups validieren"]
-        B --> C["Review <2s"]
+        B --> C["Review"]
         C --> D{"Sprint done?"}
         D -->|Ja| E["Code pushen"]
         D -->|Nein| B
